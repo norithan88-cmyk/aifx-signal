@@ -1,6 +1,42 @@
 {
   "events": [
     {
+      "title": "本日のスケジュール",
+      "link": "https://zai.diamond.jp/articles/-/499055",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-11-15T21:40:05+00:00",
+      "detected_at_utc": "2026-11-15T22:01:04.457115+00:00",
+      "baseline": {
+        "t": "2026-11-15T22:01:04.457115+00:00",
+        "price": 159.686,
+        "dxy": 103.41,
+        "usd_strength_score": 8.4
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "週明け早朝のドル円、小動き　159.70円挟みで推移",
+      "link": "https://zai.diamond.jp/articles/-/499054",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-11-15T21:05:00+00:00",
+      "detected_at_utc": "2026-11-15T22:01:04.457115+00:00",
+      "baseline": {
+        "t": "2026-11-15T22:01:04.457115+00:00",
+        "price": 159.686,
+        "dxy": 103.41,
+        "usd_strength_score": 8.4
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "NY金先物は小幅続落、FRB高官のタカ派発言で追加利上げ観測が重し",
       "link": "https://zai.diamond.jp/articles/-/499052",
       "source": "ザイFX！",
@@ -2749,101 +2785,7 @@
       "relevance": "low",
       "summary": "「ニューヨーク外国為替市場概況・24時　ドル円、2カ月ぶり高値」の報道後、USD/JPYは4時間で-0.08%。DXYは102.85から102.90へ上昇、USD強弱スコアも+21から+24へ上昇。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ドル円、上伸　159.70円まで上げ幅拡大",
-      "link": "https://zai.diamond.jp/articles/-/498871",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-11-11T14:43:00+00:00",
-      "detected_at_utc": "2026-11-11T16:15:29.068937+00:00",
-      "baseline": {
-        "t": "2026-11-11T16:15:29.068937+00:00",
-        "price": 159.815,
-        "dxy": 102.85,
-        "usd_strength_score": 20.6
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-11-11T22:48:44.715126+00:00",
-          "price": 159.688,
-          "dxy": 102.9,
-          "usd_strength_score": 23.7,
-          "delta_price_pct": -0.079
-        },
-        "1h": {
-          "t": "2026-11-11T22:48:44.715126+00:00",
-          "price": 159.688,
-          "dxy": 102.9,
-          "usd_strength_score": 23.7,
-          "delta_price_pct": -0.079
-        },
-        "2h": {
-          "t": "2026-11-11T22:48:44.715126+00:00",
-          "price": 159.688,
-          "dxy": 102.9,
-          "usd_strength_score": 23.7,
-          "delta_price_pct": -0.079
-        },
-        "4h": {
-          "t": "2026-11-11T22:48:44.715126+00:00",
-          "price": 159.688,
-          "dxy": 102.9,
-          "usd_strength_score": 23.7,
-          "delta_price_pct": -0.079
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ドル円、上伸　159.70円まで上げ幅拡大」の報道後、USD/JPYは4時間で-0.08%。DXYは102.85から102.90へ上昇、USD強弱スコアも+21から+24へ上昇。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "NY外為：ドル・円200DMA上回る、ドル続伸、米追加利上げや原油高",
-      "link": "https://zai.diamond.jp/articles/-/498870",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-11-11T14:38:05+00:00",
-      "detected_at_utc": "2026-11-11T16:15:29.068937+00:00",
-      "baseline": {
-        "t": "2026-11-11T16:15:29.068937+00:00",
-        "price": 159.815,
-        "dxy": 102.85,
-        "usd_strength_score": 20.6
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-11-11T22:48:44.715126+00:00",
-          "price": 159.688,
-          "dxy": 102.9,
-          "usd_strength_score": 23.7,
-          "delta_price_pct": -0.079
-        },
-        "1h": {
-          "t": "2026-11-11T22:48:44.715126+00:00",
-          "price": 159.688,
-          "dxy": 102.9,
-          "usd_strength_score": 23.7,
-          "delta_price_pct": -0.079
-        },
-        "2h": {
-          "t": "2026-11-11T22:48:44.715126+00:00",
-          "price": 159.688,
-          "dxy": 102.9,
-          "usd_strength_score": 23.7,
-          "delta_price_pct": -0.079
-        },
-        "4h": {
-          "t": "2026-11-11T22:48:44.715126+00:00",
-          "price": 159.688,
-          "dxy": 102.9,
-          "usd_strength_score": 23.7,
-          "delta_price_pct": -0.079
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「NY外為：ドル・円200DMA上回る、ドル続伸、米追加利上げや原油高」の報道後、USD/JPYは4時間で-0.08%。DXYは102.85から102.90へ上昇、USD強弱スコアも+21から+24へ上昇。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-11-15T17:27:06.998514+00:00"
+  "updated_at_utc": "2026-11-15T22:01:04.457115+00:00"
 }
