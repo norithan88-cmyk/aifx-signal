@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-22T10:13:27.526268+00:00",
+  "generated_at_utc": "2026-11-22T17:52:52.581605+00:00",
   "pair": "USD/JPY",
   "latest_price": 158.512,
   "day_change_pct": -0.69,
@@ -26,9 +26,9 @@
   "trend_signal": {
     "bias": "WAIT",
     "bias_label": "様子見",
-    "position_sigma": 0.59,
+    "position_sigma": 0.6,
     "gate_threshold": 2.2,
-    "lead": "様子見 ― 1時間足はトレンド確定基準(±2.2σ)に届いていない（現在0.59σ）",
+    "lead": "様子見 ― 1時間足はトレンド確定基準(±2.2σ)に届いていない（現在0.60σ）",
     "entry": null,
     "stop_loss": null,
     "note": "反発型（上のシグナル）とは別ロジックの補完シグナルです。なだらかな一直線トレンドを狙い撃ちする代わりに、勝率・PFは反発型より低めです（19ヶ月検証: 勝率43.5%・PF1.63）。"
@@ -37,12 +37,12 @@
     {
       "key": "m5",
       "label": "5分足",
-      "position_sigma": -1.47,
+      "position_sigma": -1.45,
       "trend": "FLAT",
       "momentum": "DOWN",
-      "mid": 158.57,
+      "mid": 158.569,
       "upper": 158.648,
-      "lower": 158.491
+      "lower": 158.49
     },
     {
       "key": "m15",
@@ -57,19 +57,19 @@
     {
       "key": "h1",
       "label": "1時間足",
-      "position_sigma": 0.59,
+      "position_sigma": 0.6,
       "trend": "DOWN",
       "momentum": "FLAT",
       "mid": 158.444,
-      "upper": 158.672,
+      "upper": 158.671,
       "lower": 158.217
     }
   ],
   "technical": {
     "macd": {
-      "macd": -0.2338,
-      "signal": -0.2124,
-      "histogram": -0.0214,
+      "macd": -0.234,
+      "signal": -0.2125,
+      "histogram": -0.0216,
       "state": "BEARISH",
       "cross": null
     },
@@ -78,7 +78,7 @@
       "state": "NEUTRAL"
     },
     "moving_averages": {
-      "ma5": 158.618,
+      "ma5": 158.617,
       "ma25": 159.012,
       "ma75": 159.334,
       "ma200": 159.42,
@@ -88,7 +88,7 @@
     "bollinger": {
       "mid": 158.876,
       "upper": 159.372,
-      "lower": 158.38,
+      "lower": 158.379,
       "price": 158.512,
       "state": "INSIDE"
     },
@@ -185,19 +185,19 @@
       "strength_score": 1.8
     },
     {
+      "code": "CAD",
+      "change_pct": 0.04,
+      "strength_score": 1.6
+    },
+    {
       "code": "GBP",
       "change_pct": -0.03,
       "strength_score": -1.1
     },
     {
       "code": "USD",
-      "change_pct": -0.03,
-      "strength_score": -1.4
-    },
-    {
-      "code": "CAD",
-      "change_pct": -0.06,
-      "strength_score": -2.5
+      "change_pct": -0.05,
+      "strength_score": -2.0
     },
     {
       "code": "NZD",
