@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-22T17:52:52.581605+00:00",
+  "generated_at_utc": "2026-11-22T23:14:37.237642+00:00",
   "pair": "USD/JPY",
   "latest_price": 158.512,
   "day_change_pct": -0.69,
@@ -26,9 +26,9 @@
   "trend_signal": {
     "bias": "WAIT",
     "bias_label": "様子見",
-    "position_sigma": 0.6,
+    "position_sigma": 0.59,
     "gate_threshold": 2.2,
-    "lead": "様子見 ― 1時間足はトレンド確定基準(±2.2σ)に届いていない（現在0.60σ）",
+    "lead": "様子見 ― 1時間足はトレンド確定基準(±2.2σ)に届いていない（現在0.59σ）",
     "entry": null,
     "stop_loss": null,
     "note": "反発型（上のシグナル）とは別ロジックの補完シグナルです。なだらかな一直線トレンドを狙い撃ちする代わりに、勝率・PFは反発型より低めです（19ヶ月検証: 勝率43.5%・PF1.63）。"
@@ -37,12 +37,12 @@
     {
       "key": "m5",
       "label": "5分足",
-      "position_sigma": -1.45,
+      "position_sigma": -1.47,
       "trend": "FLAT",
       "momentum": "DOWN",
-      "mid": 158.569,
+      "mid": 158.57,
       "upper": 158.648,
-      "lower": 158.49
+      "lower": 158.491
     },
     {
       "key": "m15",
@@ -57,19 +57,19 @@
     {
       "key": "h1",
       "label": "1時間足",
-      "position_sigma": 0.6,
+      "position_sigma": 0.59,
       "trend": "DOWN",
       "momentum": "FLAT",
       "mid": 158.444,
-      "upper": 158.671,
+      "upper": 158.672,
       "lower": 158.217
     }
   ],
   "technical": {
     "macd": {
-      "macd": -0.234,
-      "signal": -0.2125,
-      "histogram": -0.0216,
+      "macd": -0.2338,
+      "signal": -0.2124,
+      "histogram": -0.0214,
       "state": "BEARISH",
       "cross": null
     },
@@ -78,7 +78,7 @@
       "state": "NEUTRAL"
     },
     "moving_averages": {
-      "ma5": 158.617,
+      "ma5": 158.618,
       "ma25": 159.012,
       "ma75": 159.334,
       "ma200": 159.42,
@@ -88,7 +88,7 @@
     "bollinger": {
       "mid": 158.876,
       "upper": 159.372,
-      "lower": 158.379,
+      "lower": 158.38,
       "price": 158.512,
       "state": "INSIDE"
     },
@@ -104,13 +104,38 @@
     "jp10y_trend": "flat",
     "jp10y_latest": 2.87,
     "dxy_trend": "flat",
-    "dxy_latest": 103.81,
+    "dxy_latest": 103.83,
     "gold_trend": "down",
     "gold_latest": 3515.4
   },
   "commentary": "方向感のない日は、休むも相場。無理に取りにいかない。",
   "market_context": "USD/JPYは現在158.51円付近で推移（直近1時間比-0.69%）。5分・15分・1時間足の方向が揃っておらず、方向感に乏しいレンジ地合い。米10年債利回りは低下基調、WTI原油は横ばい基調で推移している。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別の経済指標発表やニュース速報の内容までは反映していません。",
-  "news": [],
+  "news": [
+    {
+      "source": "ザイFX！",
+      "title": "東京外国為替市場概況・8時　ドル円、小動き",
+      "link": "https://zai.diamond.jp/articles/-/499483",
+      "published_at_utc": "2026-11-22T23:06:00+00:00"
+    },
+    {
+      "source": "ザイFX！",
+      "title": "東京為替見通し＝ドル円、日米株価下落を受けたリスク回避の円買いが継続か",
+      "link": "https://zai.diamond.jp/articles/-/499482",
+      "published_at_utc": "2026-11-22T23:00:00+00:00"
+    },
+    {
+      "source": "ザイFX！",
+      "title": "ドル円　158.60円前後、レンジは158.51円から158.67円",
+      "link": "https://zai.diamond.jp/articles/-/499480",
+      "published_at_utc": "2026-11-22T21:42:00+00:00"
+    },
+    {
+      "source": "ザイFX！",
+      "title": "本日のスケジュール",
+      "link": "https://zai.diamond.jp/articles/-/499479",
+      "published_at_utc": "2026-11-22T21:40:05+00:00"
+    }
+  ],
   "disclaimer": "本データはルールベースの参考情報であり、投資成果を保証するものではありません。",
   "daily_analysis": {
     "date": "2026-09-27",
@@ -196,18 +221,18 @@
     },
     {
       "code": "USD",
-      "change_pct": -0.05,
-      "strength_score": -2.0
+      "change_pct": -0.08,
+      "strength_score": -3.0
     },
     {
       "code": "NZD",
-      "change_pct": -0.37,
-      "strength_score": -14.7
+      "change_pct": -0.21,
+      "strength_score": -8.3
     },
     {
       "code": "AUD",
-      "change_pct": -0.59,
-      "strength_score": -23.6
+      "change_pct": -0.57,
+      "strength_score": -22.8
     }
   ]
 }
