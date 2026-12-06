@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T06:48:36.393256+00:00",
+  "generated_at_utc": "2026-12-06T15:59:09.529175+00:00",
   "pair": "USD/JPY",
   "latest_price": 160.706,
   "day_change_pct": -0.11,
@@ -171,8 +171,8 @@
   "currency_strength": [
     {
       "code": "CAD",
-      "change_pct": 0.25,
-      "strength_score": 10.2
+      "change_pct": 0.32,
+      "strength_score": 12.7
     },
     {
       "code": "GBP",
@@ -191,8 +191,13 @@
     },
     {
       "code": "USD",
-      "change_pct": 0.05,
-      "strength_score": 2.0
+      "change_pct": -0.01,
+      "strength_score": -0.4
+    },
+    {
+      "code": "NZD",
+      "change_pct": -0.08,
+      "strength_score": -3.2
     },
     {
       "code": "CHF",
@@ -200,14 +205,9 @@
       "strength_score": -4.1
     },
     {
-      "code": "NZD",
-      "change_pct": -0.27,
-      "strength_score": -11.0
-    },
-    {
       "code": "AUD",
-      "change_pct": -0.65,
-      "strength_score": -25.8
+      "change_pct": -0.48,
+      "strength_score": -19.2
     }
   ]
 }
