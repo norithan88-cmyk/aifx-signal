@@ -1,6 +1,114 @@
 {
   "events": [
     {
+      "title": "[通貨オプション]R/R、円コール買い優勢",
+      "link": "https://zai.diamond.jp/articles/-/501014",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-17T19:40:05+00:00",
+      "detected_at_utc": "2026-12-17T20:00:42.466340+00:00",
+      "baseline": {
+        "t": "2026-12-17T20:00:42.466340+00:00",
+        "price": 161.466,
+        "dxy": 106.06,
+        "usd_strength_score": -21.5
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "NY市場動向（午後2時台）：ダウ934ドル高、原油先物2.82ドル高",
+      "link": "https://zai.diamond.jp/articles/-/501013",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-17T19:14:05+00:00",
+      "detected_at_utc": "2026-12-17T20:00:42.466340+00:00",
+      "baseline": {
+        "t": "2026-12-17T20:00:42.466340+00:00",
+        "price": 161.466,
+        "dxy": 106.06,
+        "usd_strength_score": -21.5
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況･4時　ドル円、もみ合い",
+      "link": "https://zai.diamond.jp/articles/-/501012",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-17T19:05:00+00:00",
+      "detected_at_utc": "2026-12-17T20:00:42.466340+00:00",
+      "baseline": {
+        "t": "2026-12-17T20:00:42.466340+00:00",
+        "price": 161.466,
+        "dxy": 106.06,
+        "usd_strength_score": -21.5
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "欧州主要株式指数、反発",
+      "link": "https://zai.diamond.jp/articles/-/501011",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-17T18:40:06+00:00",
+      "detected_at_utc": "2026-12-17T20:00:42.466340+00:00",
+      "baseline": {
+        "t": "2026-12-17T20:00:42.466340+00:00",
+        "price": 161.466,
+        "dxy": 106.06,
+        "usd_strength_score": -21.5
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "欧州マーケットダイジェスト・17日　株高・金利上昇・ユーロ底堅い",
+      "link": "https://zai.diamond.jp/articles/-/501010",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-17T18:25:00+00:00",
+      "detected_at_utc": "2026-12-17T20:00:42.466340+00:00",
+      "baseline": {
+        "t": "2026-12-17T20:00:42.466340+00:00",
+        "price": 161.466,
+        "dxy": 106.06,
+        "usd_strength_score": -21.5
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "NY市場動向（午後0時台）：ダウ931ドル高、原油先物3.16ドル高",
+      "link": "https://zai.diamond.jp/articles/-/501009",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-17T17:37:05+00:00",
+      "detected_at_utc": "2026-12-17T20:00:42.466340+00:00",
+      "baseline": {
+        "t": "2026-12-17T20:00:42.466340+00:00",
+        "price": 161.466,
+        "dxy": 106.06,
+        "usd_strength_score": -21.5
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "【市場反応】米11月中古住宅販売成約指数は予想外に3カ月連続のマイナス、ドルは戻りが鈍い",
       "link": "https://zai.diamond.jp/articles/-/501001",
       "source": "ザイFX！",
@@ -12,11 +120,40 @@
         "dxy": 106.29,
         "usd_strength_score": -12.9
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "1h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "2h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "4h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「【市場反応】米11月中古住宅販売成約指数は予想外に3カ月連続のマイナス、ドルは戻りが鈍い」の報道後、USD/JPYは4時間で-0.02%。DXYは106.29から106.06へ低下、USD強弱スコアも-13から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ニューヨーク外国為替市場概況・24時　ユーロドル、上値重い",
@@ -30,11 +167,40 @@
         "dxy": 106.29,
         "usd_strength_score": -12.9
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "1h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "2h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "4h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ニューヨーク外国為替市場概況・24時　ユーロドル、上値重い」の報道後、USD/JPYは4時間で-0.02%。DXYは106.29から106.06へ低下、USD強弱スコアも-13から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "【速報】米・11月中古住宅販売成約指数はー0.6％",
@@ -48,11 +214,40 @@
         "dxy": 106.29,
         "usd_strength_score": -12.9
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "1h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "2h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "4h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「【速報】米・11月中古住宅販売成約指数はー0.6％」の報道後、USD/JPYは4時間で-0.02%。DXYは106.29から106.06へ低下、USD強弱スコアも-13から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "NY外為：ポンド売り、英中銀は予想外に据え置き決定。",
@@ -66,11 +261,40 @@
         "dxy": 106.29,
         "usd_strength_score": -12.9
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "1h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "2h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "4h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「NY外為：ポンド売り、英中銀は予想外に据え置き決定。」の報道後、USD/JPYは4時間で-0.02%。DXYは106.29から106.06へ低下、USD強弱スコアも-13から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "【まもなく】米・11月中古住宅販売成約指数の発表です（日本時間24：00）",
@@ -84,11 +308,40 @@
         "dxy": 106.29,
         "usd_strength_score": -12.9
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "1h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "2h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "4h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「【まもなく】米・11月中古住宅販売成約指数の発表です（日本時間24：00）」の報道後、USD/JPYは4時間で-0.02%。DXYは106.29から106.06へ低下、USD強弱スコアも-13から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "【市場反応】米先週分新規失業保険申請件数は57年ぶり低水準を記録、ドル底堅い",
@@ -102,11 +355,40 @@
         "dxy": 106.29,
         "usd_strength_score": -12.9
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "1h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "2h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        },
+        "4h": {
+          "t": "2026-12-17T20:00:42.466340+00:00",
+          "price": 161.466,
+          "dxy": 106.06,
+          "usd_strength_score": -21.5,
+          "delta_price_pct": -0.023
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「【市場反応】米先週分新規失業保険申請件数は57年ぶり低水準を記録、ドル底堅い」の報道後、USD/JPYは4時間で-0.02%。DXYは106.29から106.06へ低下、USD強弱スコアも-13から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "東京為替概況：ドル・円は伸び悩み、午後も上値は重い",
@@ -2396,298 +2678,7 @@
       "relevance": "low",
       "summary": "「NYマーケットダイジェスト・11日　株まちまち・金利低下・ユーロ失速」の報道後、USD/JPYは4時間で+0.00%。DXYは105.49から105.51へ上昇、USD強弱スコアも-9から-9へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・11日　ユーロドル、反発",
-      "link": "https://zai.diamond.jp/articles/-/500673",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-11T22:04:00+00:00",
-      "detected_at_utc": "2026-12-12T02:58:53.240404+00:00",
-      "baseline": {
-        "t": "2026-12-12T02:58:53.240404+00:00",
-        "price": 161.37,
-        "dxy": 105.49,
-        "usd_strength_score": -9.0
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-12T17:58:11.128470+00:00",
-          "price": 161.37,
-          "dxy": 105.51,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.0
-        },
-        "1h": {
-          "t": "2026-12-12T17:58:11.128470+00:00",
-          "price": 161.37,
-          "dxy": 105.51,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.0
-        },
-        "2h": {
-          "t": "2026-12-12T17:58:11.128470+00:00",
-          "price": 161.37,
-          "dxy": 105.51,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.0
-        },
-        "4h": {
-          "t": "2026-12-12T17:58:11.128470+00:00",
-          "price": 161.37,
-          "dxy": 105.51,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.0
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ニューヨーク外国為替市場概況・11日　ユーロドル、反発」の報道後、USD/JPYは4時間で+0.00%。DXYは105.49から105.51へ上昇、USD強弱スコアも-9から-9へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "大証ナイト終値58580円、通常取引終値比820円高",
-      "link": "https://zai.diamond.jp/articles/-/500672",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-11T21:02:06+00:00",
-      "detected_at_utc": "2026-12-12T02:58:53.240404+00:00",
-      "baseline": {
-        "t": "2026-12-12T02:58:53.240404+00:00",
-        "price": 161.37,
-        "dxy": 105.49,
-        "usd_strength_score": -9.0
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-12T17:58:11.128470+00:00",
-          "price": 161.37,
-          "dxy": 105.51,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.0
-        },
-        "1h": {
-          "t": "2026-12-12T17:58:11.128470+00:00",
-          "price": 161.37,
-          "dxy": 105.51,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.0
-        },
-        "2h": {
-          "t": "2026-12-12T17:58:11.128470+00:00",
-          "price": 161.37,
-          "dxy": 105.51,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.0
-        },
-        "4h": {
-          "t": "2026-12-12T17:58:11.128470+00:00",
-          "price": 161.37,
-          "dxy": 105.51,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.0
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「大証ナイト終値58580円、通常取引終値比820円高」の報道後、USD/JPYは4時間で+0.00%。DXYは105.49から105.51へ上昇、USD強弱スコアも-9から-9へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "12月11日のNY為替・原油概況",
-      "link": "https://zai.diamond.jp/articles/-/500671",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-11T20:54:05+00:00",
-      "detected_at_utc": "2026-12-12T02:58:53.240404+00:00",
-      "baseline": {
-        "t": "2026-12-12T02:58:53.240404+00:00",
-        "price": 161.37,
-        "dxy": 105.49,
-        "usd_strength_score": -9.0
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-12T17:58:11.128470+00:00",
-          "price": 161.37,
-          "dxy": 105.51,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.0
-        },
-        "1h": {
-          "t": "2026-12-12T17:58:11.128470+00:00",
-          "price": 161.37,
-          "dxy": 105.51,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.0
-        },
-        "2h": {
-          "t": "2026-12-12T17:58:11.128470+00:00",
-          "price": 161.37,
-          "dxy": 105.51,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.0
-        },
-        "4h": {
-          "t": "2026-12-12T17:58:11.128470+00:00",
-          "price": 161.37,
-          "dxy": 105.51,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.0
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「12月11日のNY為替・原油概況」の報道後、USD/JPYは4時間で+0.00%。DXYは105.49から105.51へ上昇、USD強弱スコアも-9から-9へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ドル・円は続落、ドル全面安",
-      "link": "https://zai.diamond.jp/articles/-/500647",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-11T09:26:05+00:00",
-      "detected_at_utc": "2026-12-11T09:50:58.805198+00:00",
-      "baseline": {
-        "t": "2026-12-11T09:50:58.805198+00:00",
-        "price": 161.099,
-        "dxy": 105.15,
-        "usd_strength_score": 10.4
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-12T02:58:53.240404+00:00",
-          "price": 161.37,
-          "dxy": 105.49,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.168
-        },
-        "1h": {
-          "t": "2026-12-12T02:58:53.240404+00:00",
-          "price": 161.37,
-          "dxy": 105.49,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.168
-        },
-        "2h": {
-          "t": "2026-12-12T02:58:53.240404+00:00",
-          "price": 161.37,
-          "dxy": 105.49,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.168
-        },
-        "4h": {
-          "t": "2026-12-12T02:58:53.240404+00:00",
-          "price": 161.37,
-          "dxy": 105.49,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.168
-        }
-      },
-      "flags": [
-        "ドル全面高（DXY急伸）",
-        "USD売り優勢への転換（強弱スコア急低下）"
-      ],
-      "relevance": "high",
-      "summary": "「ドル・円は続落、ドル全面安」の報道後、USD/JPYは4時間で+0.17%。DXYは105.15から105.49へ上昇、USD強弱スコアも+10から-9へ低下。ドル全面高（DXY急伸）、USD売り優勢への転換（強弱スコア急低下）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ドル円　161円割れ、前日ドル高の反動続く",
-      "link": "https://zai.diamond.jp/articles/-/500646",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-11T09:16:00+00:00",
-      "detected_at_utc": "2026-12-11T09:50:58.805198+00:00",
-      "baseline": {
-        "t": "2026-12-11T09:50:58.805198+00:00",
-        "price": 161.099,
-        "dxy": 105.15,
-        "usd_strength_score": 10.4
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-12T02:58:53.240404+00:00",
-          "price": 161.37,
-          "dxy": 105.49,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.168
-        },
-        "1h": {
-          "t": "2026-12-12T02:58:53.240404+00:00",
-          "price": 161.37,
-          "dxy": 105.49,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.168
-        },
-        "2h": {
-          "t": "2026-12-12T02:58:53.240404+00:00",
-          "price": 161.37,
-          "dxy": 105.49,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.168
-        },
-        "4h": {
-          "t": "2026-12-12T02:58:53.240404+00:00",
-          "price": 161.37,
-          "dxy": 105.49,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.168
-        }
-      },
-      "flags": [
-        "ドル全面高（DXY急伸）",
-        "USD売り優勢への転換（強弱スコア急低下）"
-      ],
-      "relevance": "high",
-      "summary": "「ドル円　161円割れ、前日ドル高の反動続く」の報道後、USD/JPYは4時間で+0.17%。DXYは105.15から105.49へ上昇、USD強弱スコアも+10から-9へ低下。ドル全面高（DXY急伸）、USD売り優勢への転換（強弱スコア急低下）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "東京為替概況：ドル・円は反落、夕方にかけて下げ幅拡大",
-      "link": "https://zai.diamond.jp/articles/-/500645",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-11T09:08:05+00:00",
-      "detected_at_utc": "2026-12-11T09:50:58.805198+00:00",
-      "baseline": {
-        "t": "2026-12-11T09:50:58.805198+00:00",
-        "price": 161.099,
-        "dxy": 105.15,
-        "usd_strength_score": 10.4
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-12T02:58:53.240404+00:00",
-          "price": 161.37,
-          "dxy": 105.49,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.168
-        },
-        "1h": {
-          "t": "2026-12-12T02:58:53.240404+00:00",
-          "price": 161.37,
-          "dxy": 105.49,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.168
-        },
-        "2h": {
-          "t": "2026-12-12T02:58:53.240404+00:00",
-          "price": 161.37,
-          "dxy": 105.49,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.168
-        },
-        "4h": {
-          "t": "2026-12-12T02:58:53.240404+00:00",
-          "price": 161.37,
-          "dxy": 105.49,
-          "usd_strength_score": -9.0,
-          "delta_price_pct": 0.168
-        }
-      },
-      "flags": [
-        "ドル全面高（DXY急伸）",
-        "USD売り優勢への転換（強弱スコア急低下）"
-      ],
-      "relevance": "high",
-      "summary": "「東京為替概況：ドル・円は反落、夕方にかけて下げ幅拡大」の報道後、USD/JPYは4時間で+0.17%。DXYは105.15から105.49へ上昇、USD強弱スコアも+10から-9へ低下。ドル全面高（DXY急伸）、USD売り優勢への転換（強弱スコア急低下）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-17T15:42:53.391593+00:00"
+  "updated_at_utc": "2026-12-17T20:00:42.466340+00:00"
 }
