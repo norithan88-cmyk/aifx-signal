@@ -1,6 +1,114 @@
 {
   "events": [
     {
+      "title": "日経平均前場引け：前日比586.23円高の60352.19円",
+      "link": "https://zai.diamond.jp/articles/-/501037",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-18T02:31:40+00:00",
+      "detected_at_utc": "2026-12-18T02:41:29.632211+00:00",
+      "baseline": {
+        "t": "2026-12-18T02:41:29.632211+00:00",
+        "price": 161.061,
+        "dxy": 105.95,
+        "usd_strength_score": -22.4
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ドル円、一時161.10円まで下落　日銀前に緩やかな円高",
+      "link": "https://zai.diamond.jp/articles/-/501036",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-18T02:21:00+00:00",
+      "detected_at_utc": "2026-12-18T02:41:29.632211+00:00",
+      "baseline": {
+        "t": "2026-12-18T02:41:29.632211+00:00",
+        "price": 161.061,
+        "dxy": 105.95,
+        "usd_strength_score": -22.4
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ハンセン指数スタート0.78％高の22043.61（前日比+170.94）",
+      "link": "https://zai.diamond.jp/articles/-/501035",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-18T02:00:18+00:00",
+      "detected_at_utc": "2026-12-18T02:41:29.632211+00:00",
+      "baseline": {
+        "t": "2026-12-18T02:41:29.632211+00:00",
+        "price": 161.061,
+        "dxy": 105.95,
+        "usd_strength_score": -22.4
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "東京外国為替市場概況・10時　ドル円、頭重い",
+      "link": "https://zai.diamond.jp/articles/-/501034",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-18T01:06:00+00:00",
+      "detected_at_utc": "2026-12-18T02:41:29.632211+00:00",
+      "baseline": {
+        "t": "2026-12-18T02:41:29.632211+00:00",
+        "price": 161.061,
+        "dxy": 105.95,
+        "usd_strength_score": -22.4
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ドル円、一時161.29円まで下落　仲値直前で輸出の売り観測",
+      "link": "https://zai.diamond.jp/articles/-/501033",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-18T00:56:00+00:00",
+      "detected_at_utc": "2026-12-18T02:41:29.632211+00:00",
+      "baseline": {
+        "t": "2026-12-18T02:41:29.632211+00:00",
+        "price": 161.061,
+        "dxy": 105.95,
+        "usd_strength_score": -22.4
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ドル・円：161円61銭付近に小幅上昇、日銀会合の結果に関心",
+      "link": "https://zai.diamond.jp/articles/-/501031",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-18T00:52:06+00:00",
+      "detected_at_utc": "2026-12-18T02:41:29.632211+00:00",
+      "baseline": {
+        "t": "2026-12-18T02:41:29.632211+00:00",
+        "price": 161.061,
+        "dxy": 105.95,
+        "usd_strength_score": -22.4
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "米先週分新規失業保険申請件数は1969年来で最低水準、雇用削減が抑制されている証拠もシステム障害の影響で労働市場判断困難",
       "link": "https://zai.diamond.jp/articles/-/501026",
       "source": "ザイFX！",
@@ -12,10 +120,32 @@
         "dxy": 106.03,
         "usd_strength_score": -18.3
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        },
+        "1h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        },
+        "2h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
+      "relevance": "low",
+      "summary": "「米先週分新規失業保険申請件数は1969年来で最低水準、雇用削減が抑制されている証拠もシステム障害の影響で労働市場判断困難」の報道後、USD/JPYは2時間で-0.27%。DXYは106.03から105.95へ低下、USD強弱スコアも-18から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": false
     },
     {
@@ -30,10 +160,32 @@
         "dxy": 106.03,
         "usd_strength_score": -18.3
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        },
+        "1h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        },
+        "2h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
+      "relevance": "low",
+      "summary": "「NY市場動向（取引終了）:ダウ1057.37ドル高（速報）、原油先物2.81ドル高」の報道後、USD/JPYは2時間で-0.27%。DXYは106.03から105.95へ低下、USD強弱スコアも-18から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": false
     },
     {
@@ -48,10 +200,32 @@
         "dxy": 106.03,
         "usd_strength_score": -18.3
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        },
+        "1h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        },
+        "2h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
+      "relevance": "low",
+      "summary": "「世界各国通貨に対する円：対ドル0.03%高、対ユーロ0.02%高」の報道後、USD/JPYは2時間で-0.27%。DXYは106.03から105.95へ低下、USD強弱スコアも-18から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": false
     },
     {
@@ -66,10 +240,32 @@
         "dxy": 106.03,
         "usd_strength_score": -18.3
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        },
+        "1h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        },
+        "2h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
+      "relevance": "low",
+      "summary": "「東京外国為替市場概況・8時　ドル円、小動き」の報道後、USD/JPYは2時間で-0.27%。DXYは106.03から105.95へ低下、USD強弱スコアも-18から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": false
     },
     {
@@ -84,10 +280,32 @@
         "dxy": 106.03,
         "usd_strength_score": -18.3
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        },
+        "1h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        },
+        "2h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
+      "relevance": "low",
+      "summary": "「NY金先物は反発、ECBの利上げを受けたユーロ高・ドル安で買い優勢」の報道後、USD/JPYは2時間で-0.27%。DXYは106.03から105.95へ低下、USD強弱スコアも-18から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": false
     },
     {
@@ -102,10 +320,32 @@
         "dxy": 106.03,
         "usd_strength_score": -18.3
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        },
+        "1h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        },
+        "2h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.272
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
+      "relevance": "low",
+      "summary": "「東京為替見通し＝ドル円、日銀の金融政策イベントに注目」の報道後、USD/JPYは2時間で-0.27%。DXYは106.03から105.95へ低下、USD強弱スコアも-18から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": false
     },
     {
@@ -141,12 +381,19 @@
           "dxy": 106.03,
           "usd_strength_score": -18.3,
           "delta_price_pct": 0.022
+        },
+        "4h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.251
         }
       },
       "flags": [],
       "relevance": "low",
-      "summary": "「[通貨オプション]R/R、円コール買い優勢」の報道後、USD/JPYは2時間で+0.02%。DXYは106.06から106.03へ低下、USD強弱スコアも-22から-18へ上昇。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": false
+      "summary": "「[通貨オプション]R/R、円コール買い優勢」の報道後、USD/JPYは4時間で-0.25%。DXYは106.06から105.95へ低下、USD強弱スコアも-22から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "NY市場動向（午後2時台）：ダウ934ドル高、原油先物2.82ドル高",
@@ -181,12 +428,19 @@
           "dxy": 106.03,
           "usd_strength_score": -18.3,
           "delta_price_pct": 0.022
+        },
+        "4h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.251
         }
       },
       "flags": [],
       "relevance": "low",
-      "summary": "「NY市場動向（午後2時台）：ダウ934ドル高、原油先物2.82ドル高」の報道後、USD/JPYは2時間で+0.02%。DXYは106.06から106.03へ低下、USD強弱スコアも-22から-18へ上昇。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": false
+      "summary": "「NY市場動向（午後2時台）：ダウ934ドル高、原油先物2.82ドル高」の報道後、USD/JPYは4時間で-0.25%。DXYは106.06から105.95へ低下、USD強弱スコアも-22から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ニューヨーク外国為替市場概況･4時　ドル円、もみ合い",
@@ -221,12 +475,19 @@
           "dxy": 106.03,
           "usd_strength_score": -18.3,
           "delta_price_pct": 0.022
+        },
+        "4h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.251
         }
       },
       "flags": [],
       "relevance": "low",
-      "summary": "「ニューヨーク外国為替市場概況･4時　ドル円、もみ合い」の報道後、USD/JPYは2時間で+0.02%。DXYは106.06から106.03へ低下、USD強弱スコアも-22から-18へ上昇。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": false
+      "summary": "「ニューヨーク外国為替市場概況･4時　ドル円、もみ合い」の報道後、USD/JPYは4時間で-0.25%。DXYは106.06から105.95へ低下、USD強弱スコアも-22から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "欧州主要株式指数、反発",
@@ -261,12 +522,19 @@
           "dxy": 106.03,
           "usd_strength_score": -18.3,
           "delta_price_pct": 0.022
+        },
+        "4h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.251
         }
       },
       "flags": [],
       "relevance": "low",
-      "summary": "「欧州主要株式指数、反発」の報道後、USD/JPYは2時間で+0.02%。DXYは106.06から106.03へ低下、USD強弱スコアも-22から-18へ上昇。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": false
+      "summary": "「欧州主要株式指数、反発」の報道後、USD/JPYは4時間で-0.25%。DXYは106.06から105.95へ低下、USD強弱スコアも-22から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "欧州マーケットダイジェスト・17日　株高・金利上昇・ユーロ底堅い",
@@ -301,12 +569,19 @@
           "dxy": 106.03,
           "usd_strength_score": -18.3,
           "delta_price_pct": 0.022
+        },
+        "4h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.251
         }
       },
       "flags": [],
       "relevance": "low",
-      "summary": "「欧州マーケットダイジェスト・17日　株高・金利上昇・ユーロ底堅い」の報道後、USD/JPYは2時間で+0.02%。DXYは106.06から106.03へ低下、USD強弱スコアも-22から-18へ上昇。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": false
+      "summary": "「欧州マーケットダイジェスト・17日　株高・金利上昇・ユーロ底堅い」の報道後、USD/JPYは4時間で-0.25%。DXYは106.06から105.95へ低下、USD強弱スコアも-22から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "NY市場動向（午後0時台）：ダウ931ドル高、原油先物3.16ドル高",
@@ -341,12 +616,19 @@
           "dxy": 106.03,
           "usd_strength_score": -18.3,
           "delta_price_pct": 0.022
+        },
+        "4h": {
+          "t": "2026-12-18T02:41:29.632211+00:00",
+          "price": 161.061,
+          "dxy": 105.95,
+          "usd_strength_score": -22.4,
+          "delta_price_pct": -0.251
         }
       },
       "flags": [],
       "relevance": "low",
-      "summary": "「NY市場動向（午後0時台）：ダウ931ドル高、原油先物3.16ドル高」の報道後、USD/JPYは2時間で+0.02%。DXYは106.06から106.03へ低下、USD強弱スコアも-22から-18へ上昇。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": false
+      "summary": "「NY市場動向（午後0時台）：ダウ931ドル高、原油先物3.16ドル高」の報道後、USD/JPYは4時間で-0.25%。DXYは106.06から105.95へ低下、USD強弱スコアも-22から-22へ低下。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "【市場反応】米11月中古住宅販売成約指数は予想外に3カ月連続のマイナス、ドルは戻りが鈍い",
@@ -2345,289 +2627,7 @@
       "relevance": "low",
       "summary": "「日経平均大引け：前日比485.35円安の58198.21円」の報道後、USD/JPYは4時間で+0.07%。DXYは105.97から105.97へ横ばい、USD強弱スコアも+12から+7へ低下。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ドル・円は続伸、162円に接近",
-      "link": "https://zai.diamond.jp/articles/-/500719",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-14T10:21:04+00:00",
-      "detected_at_utc": "2026-12-14T10:39:50.078296+00:00",
-      "baseline": {
-        "t": "2026-12-14T10:39:50.078296+00:00",
-        "price": 161.904,
-        "dxy": 105.75,
-        "usd_strength_score": 21.3
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "1h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "2h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "4h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ドル・円は続伸、162円に接近」の報道後、USD/JPYは4時間で-0.04%。DXYは105.75から105.97へ上昇、USD強弱スコアも+21から+12へ低下。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ドル・円は堅調、162円を目指す展開",
-      "link": "https://zai.diamond.jp/articles/-/500718",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-14T09:30:05+00:00",
-      "detected_at_utc": "2026-12-14T10:39:50.078296+00:00",
-      "baseline": {
-        "t": "2026-12-14T10:39:50.078296+00:00",
-        "price": 161.904,
-        "dxy": 105.75,
-        "usd_strength_score": 21.3
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "1h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "2h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "4h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ドル・円は堅調、162円を目指す展開」の報道後、USD/JPYは4時間で-0.04%。DXYは105.75から105.97へ上昇、USD強弱スコアも+21から+12へ低下。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "東京為替概況： ドル・円は小じっかり、午後は堅調",
-      "link": "https://zai.diamond.jp/articles/-/500717",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-14T08:48:05+00:00",
-      "detected_at_utc": "2026-12-14T10:39:50.078296+00:00",
-      "baseline": {
-        "t": "2026-12-14T10:39:50.078296+00:00",
-        "price": 161.904,
-        "dxy": 105.75,
-        "usd_strength_score": 21.3
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "1h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "2h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "4h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「東京為替概況： ドル・円は小じっかり、午後は堅調」の報道後、USD/JPYは4時間で-0.04%。DXYは105.75から105.97へ上昇、USD強弱スコアも+21から+12へ低下。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "欧州主要株価指数一覧",
-      "link": "https://zai.diamond.jp/articles/-/500716",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-14T08:45:18+00:00",
-      "detected_at_utc": "2026-12-14T10:39:50.078296+00:00",
-      "baseline": {
-        "t": "2026-12-14T10:39:50.078296+00:00",
-        "price": 161.904,
-        "dxy": 105.75,
-        "usd_strength_score": 21.3
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "1h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "2h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "4h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「欧州主要株価指数一覧」の報道後、USD/JPYは4時間で-0.04%。DXYは105.75から105.97へ上昇、USD強弱スコアも+21から+12へ低下。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ドル円、じり高　161.76円まで7月30日以来の高値更新",
-      "link": "https://zai.diamond.jp/articles/-/500715",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-14T08:33:00+00:00",
-      "detected_at_utc": "2026-12-14T10:39:50.078296+00:00",
-      "baseline": {
-        "t": "2026-12-14T10:39:50.078296+00:00",
-        "price": 161.904,
-        "dxy": 105.75,
-        "usd_strength_score": 21.3
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "1h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "2h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "4h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ドル円、じり高　161.76円まで7月30日以来の高値更新」の報道後、USD/JPYは4時間で-0.04%。DXYは105.75から105.97へ上昇、USD強弱スコアも+21から+12へ低下。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ドル・円は小じっかり、午後は堅調",
-      "link": "https://zai.diamond.jp/articles/-/500714",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-14T08:31:05+00:00",
-      "detected_at_utc": "2026-12-14T10:39:50.078296+00:00",
-      "baseline": {
-        "t": "2026-12-14T10:39:50.078296+00:00",
-        "price": 161.904,
-        "dxy": 105.75,
-        "usd_strength_score": 21.3
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "1h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "2h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        },
-        "4h": {
-          "t": "2026-12-15T07:58:34.010197+00:00",
-          "price": 161.839,
-          "dxy": 105.97,
-          "usd_strength_score": 11.9,
-          "delta_price_pct": -0.04
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ドル・円は小じっかり、午後は堅調」の報道後、USD/JPYは4時間で-0.04%。DXYは105.75から105.97へ上昇、USD強弱スコアも+21から+12へ低下。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-17T23:32:42.846283+00:00"
+  "updated_at_utc": "2026-12-18T02:41:29.632211+00:00"
 }
