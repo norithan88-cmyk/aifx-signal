@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-22T21:05:55.065680+00:00",
+  "generated_at_utc": "2026-12-23T01:19:41.078673+00:00",
   "pair": "USD/JPY",
-  "latest_price": 161.668,
-  "day_change_pct": -0.02,
+  "latest_price": 161.663,
+  "day_change_pct": -0.06,
   "signal": {
     "bias": "WAIT",
     "bias_label": "方向感なし",
     "stars": 2,
     "confidence": 50,
     "confidence_breakdown": {
-      "timeframes_note": "5分足:中央 / 15分足:中央 / 1時間足:中央 → 3時間足の方向が一致していません",
+      "timeframes_note": "5分足:上方向 / 15分足:中央 / 1時間足:中央 → 3時間足の方向が一致していません",
       "calc_note": "3時間足の方向が揃っていないため、基本値50%のままです。"
     }
   },
@@ -26,9 +26,9 @@
   "trend_signal": {
     "bias": "WAIT",
     "bias_label": "様子見",
-    "position_sigma": 0.69,
+    "position_sigma": 0.66,
     "gate_threshold": 2.2,
-    "lead": "様子見 ― 1時間足はトレンド確定基準(±2.2σ)に届いていない（現在0.69σ）",
+    "lead": "様子見 ― 1時間足はトレンド確定基準(±2.2σ)に届いていない（現在0.66σ）",
     "entry": null,
     "stop_loss": null,
     "note": "反発型（上のシグナル）とは別ロジックの補完シグナルです。なだらかな一直線トレンドを狙い撃ちする代わりに、勝率・PFは反発型より低めです（19ヶ月検証: 勝率43.5%・PF1.63）。"
@@ -37,59 +37,59 @@
     {
       "key": "m5",
       "label": "5分足",
-      "position_sigma": -0.68,
+      "position_sigma": 2.13,
       "trend": "FLAT",
-      "momentum": "FLAT",
-      "mid": 161.676,
-      "upper": 161.695,
-      "lower": 161.658
+      "momentum": "UP",
+      "mid": 161.569,
+      "upper": 161.657,
+      "lower": 161.481
     },
     {
       "key": "m15",
       "label": "15分足",
-      "position_sigma": -0.89,
+      "position_sigma": 0.79,
       "trend": "FLAT",
       "momentum": "FLAT",
-      "mid": 161.694,
-      "upper": 161.748,
-      "lower": 161.64
+      "mid": 161.631,
+      "upper": 161.711,
+      "lower": 161.551
     },
     {
       "key": "h1",
       "label": "1時間足",
-      "position_sigma": 0.69,
+      "position_sigma": 0.66,
       "trend": "FLAT",
       "momentum": "FLAT",
-      "mid": 161.62,
-      "upper": 161.765,
-      "lower": 161.476
+      "mid": 161.616,
+      "upper": 161.76,
+      "lower": 161.472
     }
   ],
   "technical": {
     "macd": {
-      "macd": 0.0095,
-      "signal": -0.0002,
-      "histogram": 0.0097,
+      "macd": 0.006,
+      "signal": 0.001,
+      "histogram": 0.005,
       "state": "BULLISH",
       "cross": null
     },
     "rsi": {
-      "value": 53.3,
+      "value": 52.7,
       "state": "NEUTRAL"
     },
     "moving_averages": {
-      "ma5": 161.674,
-      "ma25": 161.635,
-      "ma75": 161.579,
-      "ma200": 161.68,
-      "price": 161.67,
+      "ma5": 161.651,
+      "ma25": 161.627,
+      "ma75": 161.583,
+      "ma200": 161.684,
+      "price": 161.663,
       "perfect_order": null
     },
     "bollinger": {
-      "mid": 161.612,
-      "upper": 161.747,
-      "lower": 161.476,
-      "price": 161.67,
+      "mid": 161.608,
+      "upper": 161.738,
+      "lower": 161.479,
+      "price": 161.663,
       "state": "INSIDE"
     },
     "support_resistance": {
@@ -99,93 +99,93 @@
   },
   "macro": {
     "us10y_trend": "up",
-    "us10y_latest": 4.98,
+    "us10y_latest": 5.02,
     "wti_trend": "down",
     "jp10y_trend": "up",
-    "jp10y_latest": 2.744,
+    "jp10y_latest": 2.754,
     "dxy_trend": "flat",
-    "dxy_latest": 106.12,
-    "gold_trend": "flat",
-    "gold_latest": 3615.4
+    "dxy_latest": 106.14,
+    "gold_trend": "down",
+    "gold_latest": 3617.3
   },
   "commentary": "方向感のない日は、休むも相場。無理に取りにいかない。",
-  "market_context": "USD/JPYは現在161.67円付近で推移（直近1時間比-0.02%）。5分・15分・1時間足の方向が揃っておらず、方向感に乏しいレンジ地合い。米10年債利回りは上昇基調、WTI原油は低下基調で推移している。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別の経済指標発表やニュース速報の内容までは反映していません。",
+  "market_context": "USD/JPYは現在161.66円付近で推移（直近1時間比-0.06%）。5分・15分・1時間足の方向が揃っておらず、方向感に乏しいレンジ地合い。米10年債利回りは上昇基調、WTI原油は低下基調で推移している。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別の経済指標発表やニュース速報の内容までは反映していません。",
   "news": [
     {
       "source": "ザイFX！",
-      "title": "12月22日のNY為替・原油概況",
-      "link": "https://zai.diamond.jp/articles/-/501251",
-      "published_at_utc": "2026-12-22T20:40:05+00:00"
+      "title": "ドル・円：下落、円買い進み161円51銭まで",
+      "link": "https://zai.diamond.jp/articles/-/501268",
+      "published_at_utc": "2026-12-23T01:06:09+00:00"
     },
     {
       "source": "ザイFX！",
-      "title": "[通貨オプション]OP売り強まる、欧米クリスマス連休控えたレンジ相場観測",
-      "link": "https://zai.diamond.jp/articles/-/501250",
-      "published_at_utc": "2026-12-22T19:40:05+00:00"
+      "title": "東京外国為替市場概況・10時　ドル円、もみ合い",
+      "link": "https://zai.diamond.jp/articles/-/501267",
+      "published_at_utc": "2026-12-23T01:04:00+00:00"
     },
     {
       "source": "ザイFX！",
-      "title": "NY市場動向（午後2時台）：ダウ23ドル安、原油先物2.34ドル高",
-      "link": "https://zai.diamond.jp/articles/-/501249",
-      "published_at_utc": "2026-12-22T19:24:04+00:00"
+      "title": "ドル円、161.51円までじり安　日経平均株価が一時380円超下落",
+      "link": "https://zai.diamond.jp/articles/-/501265",
+      "published_at_utc": "2026-12-23T00:21:00+00:00"
     },
     {
       "source": "ザイFX！",
-      "title": "米消費者は12月高金利や労働市場の悪化見通し強める、来年の支出は緩やかな伸びに",
-      "link": "https://zai.diamond.jp/articles/-/501248",
-      "published_at_utc": "2026-12-22T19:09:05+00:00"
+      "title": "日経平均寄り付き：前日比171.11円安の60842.49円",
+      "link": "https://zai.diamond.jp/articles/-/501264",
+      "published_at_utc": "2026-12-23T00:07:18+00:00"
     },
     {
       "source": "ザイFX！",
-      "title": "ニューヨーク外国為替市場概況･4時　ドル円、小動き",
-      "link": "https://zai.diamond.jp/articles/-/501247",
-      "published_at_utc": "2026-12-22T19:05:00+00:00"
+      "title": "ドル・円はもみ合いか、薄商いの中で指標発表後に値が飛びやすい点には注意したい",
+      "link": "https://zai.diamond.jp/articles/-/501263",
+      "published_at_utc": "2026-12-22T23:51:05+00:00"
     },
     {
       "source": "ザイFX！",
-      "title": "NY外為：ドル底堅い、米20年債入札は順調",
-      "link": "https://zai.diamond.jp/articles/-/501246",
-      "published_at_utc": "2026-12-22T18:41:04+00:00"
+      "title": "ドル円　161.64円付近、SGX日経225先物は60880円でスタート",
+      "link": "https://zai.diamond.jp/articles/-/501262",
+      "published_at_utc": "2026-12-22T23:33:00+00:00"
     }
   ],
   "disclaimer": "本データはルールベースの参考情報であり、投資成果を保証するものではありません。",
   "daily_analysis": {
     "date": "2026-12-23",
-    "updated_at_jst": "2026-12-23 03:32",
-    "headline": "ドル円は方向感を欠く展開、各時間足でレンジ相場が継続",
+    "updated_at_jst": "2026-12-23 08:32",
+    "headline": "ドル円は161.60円台で方向感の乏しいレンジ推移",
     "advice": [
-      "現在のドル円は161円50銭付近で推移し、直近1時間の変動率は小幅なマイナスとなっています。各時間足のボリンジャーバンドや移動平均線のトレンドは横ばいを示しており、方向感に乏しいレンジ地合いとなっています。",
-      "テクニカル面では、RSIが47.2の中立水準で推移し、MACDはわずかに強気を示す一方でヒストグラムは縮小傾向にあります。米10年債利回りが上昇基調にあるなか、ドルインデックスは横ばい、通貨強弱ではドルが弱含む展開となっています。"
+      "現在のドル円は161.66円付近で推移しており、各時間足のテクニカル指標においてトレンドが横ばいとなる中、方向感に乏しいレンジ相場が形成されています。5分足や15分足では中心線近辺での値動きが見られる一方、1時間足のMACDはBULLISHを示し、RSIは53.3の中立水準となっています。",
+      "外部環境では米10年債利回りが4.98%と上昇基調にあるほか、日本10年債利回りも2.744%へと上昇しています。通貨強弱では米ドルが弱含みの一方で円はほぼ横ばいとなっており、米国時間の経済指標発表を控えて様子見ムードが広がっています。"
     ],
     "scenarios": [
       {
-        "label": "本命メインシナリオ",
+        "label": "本命：レンジ継続",
         "probability": 50,
         "color": "neutral",
-        "body": "サポートとレジスタンスの間での小動きが続き、方向感が定まらないまま推移する展開を想定します。"
+        "body": "上下のサポート・レジスタンスの間で小幅な値動きが続き、方向感が定まらない展開を想定します。"
       },
       {
-        "label": "上抜けシナリオ",
+        "label": "上抜け：レジスタンス試行",
         "probability": 25,
         "color": "buy",
-        "body": "買い圧力が強まりレジスタンスを上抜けた場合、上値トライの動きが強まる可能性があります。"
+        "body": "米金利の上昇などを背景に買い圧力が強まり、161.934円のレジスタンス方向へ向かう動きを想定します。"
       },
       {
-        "label": "下抜けシナリオ",
+        "label": "下抜け：サポート試行",
         "probability": 25,
         "color": "sell",
-        "body": "売り圧力が優勢となりサポートを下抜けた場合、下値方向への推移が進む可能性があります。"
+        "body": "米ドル売りが優勢となるなか、161.358円のサポート方向へ反落する動きを想定します。"
       }
     ],
-    "economic_events_note": "本日は米国において、コアPCE価格指数や四半期GDP改定値などの重要経済指標の発表が予定されており、発表前後の値動きに注意が必要です。",
+    "economic_events_note": "本日は米国においてCore PCE Price Index m/mおよびFinal GDP q/qなどの重要指標の発表が予定されており、結果を受けた相場の変動に注意が必要です。",
     "order_plan": {
-      "lead": "方向感が定まらないレンジ地合いのため、突飛な値動きに対する慎重な姿勢が求められます。",
+      "lead": "方向感が定まらないレンジ相場のため、明確なブレイクアウトを確認するまでは様子見を基本とします。",
       "entry": "様子見（新規エントリーなし）",
       "take_profit": "‒",
       "stop_loss": "‒",
-      "sub_note": "主要なサポートやレジスタンス周辺での値動きを観察しつつ、無理のないポジション管理を心がけてください。"
+      "sub_note": "主要なサポートおよびレジスタンス付近での値動きと指標発表時の反応を慎重に見極める方針とします。"
     },
-    "risk_note": "経済指標の発表前後は一時的な価格の乱高下が発生する可能性があるため、急な変動に対する警戒が必要です。"
+    "risk_note": "重要経済指標の発表直後は一時的な乱高下が発生する可能性があるため、ポジション管理には十分な注意が必要です。"
   },
   "chatgpt_analysis": {
     "date_label": "2026年12月23日（水）",
@@ -208,43 +208,43 @@
   "currency_strength": [
     {
       "code": "NZD",
-      "change_pct": 0.28,
-      "strength_score": 11.2
+      "change_pct": 0.51,
+      "strength_score": 20.5
     },
     {
       "code": "AUD",
-      "change_pct": 0.14,
-      "strength_score": 5.7
-    },
-    {
-      "code": "CAD",
-      "change_pct": 0.12,
-      "strength_score": 4.9
-    },
-    {
-      "code": "GBP",
-      "change_pct": 0.12,
-      "strength_score": 4.7
+      "change_pct": 0.32,
+      "strength_score": 12.8
     },
     {
       "code": "CHF",
+      "change_pct": 0.22,
+      "strength_score": 8.9
+    },
+    {
+      "code": "CAD",
+      "change_pct": 0.2,
+      "strength_score": 8.0
+    },
+    {
+      "code": "GBP",
+      "change_pct": 0.2,
+      "strength_score": 7.9
+    },
+    {
+      "code": "JPY",
+      "change_pct": 0.06,
+      "strength_score": 2.4
+    },
+    {
+      "code": "EUR",
       "change_pct": 0.05,
       "strength_score": 2.1
     },
     {
-      "code": "JPY",
-      "change_pct": 0.01,
-      "strength_score": 0.6
-    },
-    {
-      "code": "EUR",
-      "change_pct": -0.03,
-      "strength_score": -1.3
-    },
-    {
       "code": "USD",
-      "change_pct": -0.1,
-      "strength_score": -4.0
+      "change_pct": -0.22,
+      "strength_score": -8.9
     }
   ]
 }
