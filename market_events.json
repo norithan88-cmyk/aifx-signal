@@ -1,6 +1,24 @@
 {
   "events": [
     {
+      "title": "本日のスケジュール",
+      "link": "https://zai.diamond.jp/articles/-/501440",
+      "source": "ザイFX！",
+      "published_at_utc": "2026-12-27T21:40:05+00:00",
+      "detected_at_utc": "2026-12-27T22:15:54.308384+00:00",
+      "baseline": {
+        "t": "2026-12-27T22:15:54.308384+00:00",
+        "price": 161.8,
+        "dxy": 106.06,
+        "usd_strength_score": -5.6
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "東京為替概況：ドル・円はドル・円は伸び悩み、節目を意識",
       "link": "https://zai.diamond.jp/articles/-/501438",
       "source": "ザイFX！",
@@ -2776,56 +2794,7 @@
       "relevance": "medium",
       "summary": "「東京外国為替市場概況・10時　ドル円、もみ合い」の報道後、USD/JPYは4時間で+0.02%。DXYは106.14から106.28へ上昇、USD強弱スコアも-9から+7へ上昇。USD買い優勢への転換（強弱スコア急上昇）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ドル円、161.51円までじり安　日経平均株価が一時380円超下落",
-      "link": "https://zai.diamond.jp/articles/-/501265",
-      "source": "ザイFX！",
-      "published_at_utc": "2026-12-23T00:21:00+00:00",
-      "detected_at_utc": "2026-12-23T01:19:41.078673+00:00",
-      "baseline": {
-        "t": "2026-12-23T01:19:41.078673+00:00",
-        "price": 161.663,
-        "dxy": 106.14,
-        "usd_strength_score": -8.9
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-23T07:28:59.154753+00:00",
-          "price": 161.693,
-          "dxy": 106.28,
-          "usd_strength_score": 6.6,
-          "delta_price_pct": 0.019
-        },
-        "1h": {
-          "t": "2026-12-23T07:28:59.154753+00:00",
-          "price": 161.693,
-          "dxy": 106.28,
-          "usd_strength_score": 6.6,
-          "delta_price_pct": 0.019
-        },
-        "2h": {
-          "t": "2026-12-23T07:28:59.154753+00:00",
-          "price": 161.693,
-          "dxy": 106.28,
-          "usd_strength_score": 6.6,
-          "delta_price_pct": 0.019
-        },
-        "4h": {
-          "t": "2026-12-23T07:28:59.154753+00:00",
-          "price": 161.693,
-          "dxy": 106.28,
-          "usd_strength_score": 6.6,
-          "delta_price_pct": 0.019
-        }
-      },
-      "flags": [
-        "USD買い優勢への転換（強弱スコア急上昇）"
-      ],
-      "relevance": "medium",
-      "summary": "「ドル円、161.51円までじり安　日経平均株価が一時380円超下落」の報道後、USD/JPYは4時間で+0.02%。DXYは106.14から106.28へ上昇、USD強弱スコアも-9から+7へ上昇。USD買い優勢への転換（強弱スコア急上昇）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-27T18:08:37.612084+00:00"
+  "updated_at_utc": "2026-12-27T22:15:54.308384+00:00"
 }
