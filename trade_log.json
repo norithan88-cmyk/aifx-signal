@@ -138,23 +138,23 @@
       "take_profit": 161.67,
       "stop_loss": 161.886,
       "confidence": 90,
-      "status": "OPEN",
-      "closed_at_utc": null,
-      "closed_price": null,
-      "pips": null
+      "status": "LOSS",
+      "closed_at_utc": "2026-12-28T02:13:43.440523+00:00",
+      "closed_price": 162.175,
+      "pips": -40.7
     }
   ],
   "stats": {
-    "total_closed": 10,
+    "total_closed": 11,
     "wins": 5,
-    "losses": 5,
-    "win_rate_pct": 50.0,
+    "losses": 6,
+    "win_rate_pct": 45.5,
     "avg_win_pips": 54.6,
-    "avg_loss_pips": -26.4,
-    "profit_factor": 2.07,
-    "total_pips": 141.0
+    "avg_loss_pips": -28.8,
+    "profit_factor": 1.58,
+    "total_pips": 100.3
   },
-  "updated_at_utc": "2026-12-27T22:15:54.308384+00:00",
+  "updated_at_utc": "2026-12-28T02:13:43.440523+00:00",
   "trend_trades": [
     {
       "id": "2026-09-03T23:20:32.012291+00:00",
@@ -263,6 +263,18 @@
       "closed_at_utc": "2026-11-04T16:18:02.394283+00:00",
       "closed_price": 158.509,
       "pips": -71.1
+    },
+    {
+      "id": "2026-12-28T02:13:43.440523+00:00",
+      "opened_at_utc": "2026-12-28T02:13:43.440523+00:00",
+      "bias": "BUY",
+      "entry": 162.175,
+      "stop_loss": 161.875,
+      "confidence": 50,
+      "status": "OPEN",
+      "closed_at_utc": null,
+      "closed_price": null,
+      "pips": null
     }
   ],
   "trend_stats": {
