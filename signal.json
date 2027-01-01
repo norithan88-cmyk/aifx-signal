@@ -1,37 +1,34 @@
 {
-  "generated_at_utc": "2027-01-01T02:58:24.659259+00:00",
+  "generated_at_utc": "2027-01-01T10:54:06.619665+00:00",
   "pair": "USD/JPY",
-  "latest_price": 162.75,
-  "day_change_pct": 0.27,
+  "latest_price": 162.55,
+  "day_change_pct": 0.07,
   "signal": {
-    "bias": "SELL",
-    "bias_label": "戻り売り優勢",
-    "stars": 5,
-    "confidence": 93,
+    "bias": "WAIT",
+    "bias_label": "方向感なし",
+    "stars": 2,
+    "confidence": 50,
     "confidence_breakdown": {
-      "timeframes_note": "5分足:下方向 / 15分足:下方向 / 1時間足:下方向 → 3時間足すべて一致、1分足の反発シグナルも確認済み",
-      "calc_note": "基本50% + 3時間足一致30% + チャネル際からの乖離度ボーナス = 93%（上限95%）"
+      "timeframes_note": "5分足:中央 / 15分足:中央 / 1時間足:下方向 → 3時間足の方向が一致していません",
+      "calc_note": "3時間足の方向が揃っていないため、基本値50%のままです。"
     }
   },
   "intervention_risk": "MID",
-  "market_mode": "TREND",
-  "market_mode_note": "5分・15分・1時間足の方向が揃っており、方向感のある地合い。",
+  "market_mode": "RANGE",
+  "market_mode_note": "時間足ごとに方向が割れており、方向感に乏しいレンジ地合い。",
   "priority_trade": {
-    "lead": "戻り売り ― 上位足の下降方向一致＋1分足の戻りからの反落",
-    "entry": 162.75,
-    "take_profit": 162.525,
-    "stop_loss": 162.995
+    "lead": "様子見 ― 5分・15分・1時間足の方向が一致していない",
+    "entry": null,
+    "take_profit": null,
+    "stop_loss": null
   },
-  "reversal_setup": {
-    "extreme": 162.975,
-    "reverted_pips": 22.5
-  },
+  "reversal_setup": null,
   "trend_signal": {
     "bias": "WAIT",
     "bias_label": "様子見",
-    "position_sigma": -1.5,
+    "position_sigma": -1.3,
     "gate_threshold": 2.2,
-    "lead": "様子見 ― 1時間足はトレンド確定基準(±2.2σ)に届いていない（現在-1.50σ）",
+    "lead": "様子見 ― 1時間足はトレンド確定基準(±2.2σ)に届いていない（現在-1.30σ）",
     "entry": null,
     "stop_loss": null,
     "note": "反発型（上のシグナル）とは別ロジックの補完シグナルです。なだらかな一直線トレンドを狙い撃ちする代わりに、勝率・PFは反発型より低めです（19ヶ月検証: 勝率43.5%・PF1.63）。"
@@ -40,64 +37,64 @@
     {
       "key": "m5",
       "label": "5分足",
-      "position_sigma": -3.26,
+      "position_sigma": 0.0,
       "trend": "FLAT",
-      "momentum": "DOWN",
-      "mid": 162.917,
-      "upper": 163.02,
-      "lower": 162.815
+      "momentum": "FLAT",
+      "mid": 162.55,
+      "upper": 162.55,
+      "lower": 162.55
     },
     {
       "key": "m15",
       "label": "15分足",
-      "position_sigma": -3.06,
+      "position_sigma": 1.0,
       "trend": "FLAT",
-      "momentum": "DOWN",
-      "mid": 162.941,
-      "upper": 163.066,
-      "lower": 162.816
+      "momentum": "FLAT",
+      "mid": 162.45,
+      "upper": 162.65,
+      "lower": 162.25
     },
     {
       "key": "h1",
       "label": "1時間足",
-      "position_sigma": -1.5,
-      "trend": "UP",
+      "position_sigma": -1.3,
+      "trend": "FLAT",
       "momentum": "DOWN",
-      "mid": 162.896,
-      "upper": 163.09,
-      "lower": 162.701
+      "mid": 162.771,
+      "upper": 163.109,
+      "lower": 162.432
     }
   ],
   "technical": {
     "macd": {
-      "macd": 0.1042,
-      "signal": 0.0954,
-      "histogram": 0.0088,
-      "state": "BULLISH",
+      "macd": -0.0026,
+      "signal": 0.0374,
+      "histogram": -0.04,
+      "state": "BEARISH",
       "cross": null
     },
     "rsi": {
-      "value": 54.9,
+      "value": 44.3,
       "state": "NEUTRAL"
     },
     "moving_averages": {
-      "ma5": 162.873,
-      "ma25": 162.614,
-      "ma75": 162.602,
-      "ma200": 162.151,
-      "price": 162.75,
+      "ma5": 162.55,
+      "ma25": 162.667,
+      "ma75": 162.593,
+      "ma200": 162.178,
+      "price": 162.55,
       "perfect_order": null
     },
     "bollinger": {
-      "mid": 162.675,
-      "upper": 163.068,
-      "lower": 162.283,
-      "price": 162.75,
+      "mid": 162.714,
+      "upper": 163.039,
+      "lower": 162.389,
+      "price": 162.55,
       "state": "INSIDE"
     },
     "support_resistance": {
       "resistance": 162.989,
-      "support": 162.037
+      "support": 162.185
     }
   },
   "macro": {
@@ -107,12 +104,12 @@
     "jp10y_trend": "flat",
     "jp10y_latest": 2.765,
     "dxy_trend": "up",
-    "dxy_latest": 107.45,
+    "dxy_latest": 107.44,
     "gold_trend": "down",
-    "gold_latest": 3588.9
+    "gold_latest": 3596.7
   },
-  "commentary": "強い相場ほど、飛び乗らない。戻りを丁寧に売る一日に。",
-  "market_context": "USD/JPYは現在162.75円付近で推移（直近1時間比+0.27%）。5分・15分・1時間足が揃って上値の重さを示す中、1分足が短期的な戻りから反落したタイミング。米10年債利回りは横ばい基調、WTI原油は低下基調で推移している。目先は上値の重い展開が想定され、高値を追わず戻りを待つスタンスが機能しやすい局面。※このまとめは実データから自動生成された定型解説です。個別の経済指標発表やニュース速報の内容までは反映していません。",
+  "commentary": "方向感のない日は、休むも相場。無理に取りにいかない。",
+  "market_context": "USD/JPYは現在162.55円付近で推移（直近1時間比+0.07%）。5分・15分・1時間足の方向が揃っておらず、方向感に乏しいレンジ地合い。米10年債利回りは横ばい基調、WTI原油は低下基調で推移している。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別の経済指標発表やニュース速報の内容までは反映していません。",
   "news": [
     {
       "source": "ザイFX！",
@@ -154,41 +151,41 @@
   "disclaimer": "本データはルールベースの参考情報であり、投資成果を保証するものではありません。",
   "daily_analysis": {
     "date": "2027-01-01",
-    "updated_at_jst": "2027-01-01 07:25",
-    "headline": "ドル円は戻り売り優勢の地合い、各時間足の状況を整理",
+    "updated_at_jst": "2027-01-01 19:46",
+    "headline": "ドル円は162.75円付近で推移、戻り売り優勢の地合い",
     "advice": [
-      "米10年債利回りが5.07%で横ばい基調となる中、DXYは107.46と上昇基調で推移している。通貨強弱ではUSDがプラス圏に位置する一方でJPYはマイナス圏となっており、全体の地合いはトレンドが形成されている。",
-      "テクニカル面では、AI総合シグナルが戻り売り優勢を示し、1分足では直近の谷から反発したタイミングでシグナルが発動している。各時間足のボリンジャーバンドや移動平均線の位置関係が確認される。"
+      "USD/JPYは162.75円前後で推移しており、AI総合シグナルは戻り売り優勢を示しています。各時間足のテクニカル指標では、5分足や15分足でボリンジャーバンドの下限付近に位置するなか、1時間足は上昇トレンドを維持しています。",
+      "通貨強弱ではUSDがプラス圏で推移し、JPYがマイナスとなるなか、米10年債利回りは5.06%付近、DXYは107.45で上昇基調となっています。"
     ],
     "scenarios": [
       {
         "label": "本命シナリオ",
-        "probability": 60,
+        "probability": 55,
         "color": "sell",
-        "body": "上値が重く推移し、戻り売り圧力が継続する展開を想定する。"
+        "body": "上値の重さが意識され、レジスタンス付近から下値サポート方向へ反落する展開を想定します。"
       },
       {
         "label": "上抜けシナリオ",
         "probability": 25,
         "color": "buy",
-        "body": "レジスタンスを上抜けた場合には、買い優勢へ移行する可能性を視野に入れる。"
+        "body": "買い圧力が強まり、直近のレジスタンスを上抜けた場合はさらなる上昇を試す展開となります。"
       },
       {
         "label": "下抜けシナリオ",
-        "probability": 15,
+        "probability": 20,
         "color": "neutral",
-        "body": "サポート付近での値動きや方向感の変化に注意しながら推移を見守る。"
+        "body": "売り圧力が優勢となり、下値サポートを下抜けた場合は下落方向への動きが強まる可能性があります。"
       }
     ],
-    "economic_events_note": "本日のJPYおよびUSDに関する中～高重要度の経済指標はありません。",
+    "economic_events_note": "本日のJPYおよびUSDに関する中〜高重要度の経済指標はありません。",
     "order_plan": {
-      "lead": "方向感のある地合いを踏まえ、テクニカル指標のシグナルに沿った立ち回りが意識される。",
+      "lead": "上値の重さを確認しつつ、戻り売りの機会を慎重に伺う方針です。",
       "entry": "162.75円付近（現在値）",
       "take_profit": "162.525円",
       "stop_loss": "162.995円",
-      "sub_note": "レジスタンスやサポートの位置を確認しつつ、突発的な変動への対応に備える。"
+      "sub_note": "指標発表の予定はないため、テクニカルな位置や各時間足のトレンドに注目しながら対応します。"
     },
-    "risk_note": "市場の急変や指標以外のニュースによる値動きには十分な注意が必要です。"
+    "risk_note": "急激な値動きが発生する場合があるため、ポジション管理には十分な注意が必要です。"
   },
   "chatgpt_analysis": {
     "date_label": "2027年1月1日（金）",
@@ -211,43 +208,43 @@
   "currency_strength": [
     {
       "code": "USD",
-      "change_pct": 0.39,
-      "strength_score": 15.4
-    },
-    {
-      "code": "GBP",
-      "change_pct": -0.19,
-      "strength_score": -7.4
-    },
-    {
-      "code": "AUD",
-      "change_pct": -0.22,
-      "strength_score": -8.8
+      "change_pct": 0.33,
+      "strength_score": 13.1
     },
     {
       "code": "JPY",
-      "change_pct": -0.27,
-      "strength_score": -10.8
+      "change_pct": -0.07,
+      "strength_score": -2.8
+    },
+    {
+      "code": "AUD",
+      "change_pct": -0.17,
+      "strength_score": -6.7
+    },
+    {
+      "code": "GBP",
+      "change_pct": -0.25,
+      "strength_score": -10.0
     },
     {
       "code": "CAD",
-      "change_pct": -0.33,
-      "strength_score": -13.3
+      "change_pct": -0.26,
+      "strength_score": -10.5
     },
     {
       "code": "NZD",
-      "change_pct": -0.54,
-      "strength_score": -21.5
-    },
-    {
-      "code": "CHF",
-      "change_pct": -0.57,
-      "strength_score": -22.7
+      "change_pct": -0.44,
+      "strength_score": -17.7
     },
     {
       "code": "EUR",
-      "change_pct": -0.59,
-      "strength_score": -23.6
+      "change_pct": -0.46,
+      "strength_score": -18.6
+    },
+    {
+      "code": "CHF",
+      "change_pct": -0.64,
+      "strength_score": -25.4
     }
   ]
 }
